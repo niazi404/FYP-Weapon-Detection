@@ -1,0 +1,51 @@
+# Model files (large)
+*.pt
+*.pth
+*.weights
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+# Note: main.spec is included for PyInstaller configuration
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.code-workspace
+.DS_Store
+
+# Data files (archives)
+*.rar
+*.zip
+*.7z
+
+# Documentation files (non-essential)
+FYP*.docx
+FYP*.pdf
+
+# Note: Excel files (.xlsx, .xls) in data/ folder are included for evaluation metrics
+# Note: Jupyter notebooks (.ipynb) in docs/notebooks/ are included as project documentation
+
+# Jupyter checkpoints only
+.ipynb_checkpoints/
+
+# Windows
+*.lnk
+Thumbs.db
+
+# Test outputs
+test_labels_corr/
